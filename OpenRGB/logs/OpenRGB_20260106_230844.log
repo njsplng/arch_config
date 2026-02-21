@@ -1,0 +1,39 @@
+    OpenRGB v0.9+ (1.0rc2)
+    Commit:  from 
+    Launched: 20260106_230844
+====================================================================================================
+
+59    |Info:    [ResourceManager] Initializing HID interfaces: Success
+59    |Info:    ------------------------------------------------------
+59    |Info:    |               Start device detection               |
+59    |Info:    ------------------------------------------------------
+61    |Info:    ------------------------------------------------------
+61    |Info:    |             Detecting I2C interfaces               |
+61    |Info:    ------------------------------------------------------
+61    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-1 Device 8086:7A23 Subsystem: 1849:7A23
+61    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+61    |Info:    ------------------------------------------------------
+61    |Info:    |               Detecting I2C devices                |
+61    |Info:    ------------------------------------------------------
+374   |Info:    ------------------------------------------------------
+374   |Info:    |            Detecting I2C DIMM modules              |
+374   |Info:    ------------------------------------------------------
+1274  |Info:    [ResourceManager] Detected occupied slot 1, bus 0, type DDR5
+1959  |Info:    [ResourceManager] Detected occupied slot 3, bus 0, type DDR5
+1978  |Info:    ------------------------------------------------------
+1978  |Info:    |               Detecting I2C PCI devices            |
+1978  |Info:    ------------------------------------------------------
+1980  |Info:    ------------------------------------------------------
+1980  |Info:    |               Detecting HID devices                |
+1980  |Info:    ------------------------------------------------------
+1998  |Info:    [ASRock Z790M-ITX WiFi] Registering RGB controller
+1998  |Info:    ------------------------------------------------------
+1998  |Info:    |            Detecting libusb HID devices            |
+1998  |Info:    ------------------------------------------------------
+4408  |Info:    ------------------------------------------------------
+4408  |Info:    |              Detecting other devices               |
+4408  |Info:    ------------------------------------------------------
+4439  |Info:    [ResourceManager] Calling Post-detection callbacks
+4439  |Info:    ------------------------------------------------------
+4439  |Info:    |                Detection completed                 |
+4439  |Info:    ------------------------------------------------------

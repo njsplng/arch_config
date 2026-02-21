@@ -1,0 +1,39 @@
+    OpenRGB v0.9+ (1.0rc2)
+    Commit:  from 
+    Launched: 20260106_231904
+====================================================================================================
+
+59    |Info:    [ResourceManager] Initializing HID interfaces: Success
+59    |Info:    ------------------------------------------------------
+59    |Info:    |               Start device detection               |
+59    |Info:    ------------------------------------------------------
+63    |Info:    ------------------------------------------------------
+63    |Info:    |             Detecting I2C interfaces               |
+63    |Info:    ------------------------------------------------------
+63    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-1 Device 8086:7A23 Subsystem: 1849:7A23
+63    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+63    |Info:    ------------------------------------------------------
+63    |Info:    |               Detecting I2C devices                |
+63    |Info:    ------------------------------------------------------
+377   |Info:    ------------------------------------------------------
+377   |Info:    |            Detecting I2C DIMM modules              |
+377   |Info:    ------------------------------------------------------
+1316  |Info:    [ResourceManager] Detected occupied slot 1, bus 0, type DDR5
+1967  |Info:    [ResourceManager] Detected occupied slot 3, bus 0, type DDR5
+1986  |Info:    ------------------------------------------------------
+1986  |Info:    |               Detecting I2C PCI devices            |
+1986  |Info:    ------------------------------------------------------
+1988  |Info:    ------------------------------------------------------
+1988  |Info:    |               Detecting HID devices                |
+1988  |Info:    ------------------------------------------------------
+2006  |Info:    [ASRock Z790M-ITX WiFi] Registering RGB controller
+2006  |Info:    ------------------------------------------------------
+2006  |Info:    |            Detecting libusb HID devices            |
+2006  |Info:    ------------------------------------------------------
+2022  |Info:    ------------------------------------------------------
+2022  |Info:    |              Detecting other devices               |
+2022  |Info:    ------------------------------------------------------
+2050  |Info:    [ResourceManager] Calling Post-detection callbacks
+2050  |Info:    ------------------------------------------------------
+2050  |Info:    |                Detection completed                 |
+2050  |Info:    ------------------------------------------------------

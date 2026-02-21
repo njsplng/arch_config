@@ -1,0 +1,47 @@
+    OpenRGB v0.9+ (1.0rc2)
+    Commit:  from 
+    Launched: 20251125_000621
+====================================================================================================
+
+52    |Info:    [ResourceManager] Initializing HID interfaces: Success
+52    |Info:    ------------------------------------------------------
+52    |Info:    |               Start device detection               |
+52    |Info:    ------------------------------------------------------
+55    |Info:    ------------------------------------------------------
+55    |Info:    |             Detecting I2C interfaces               |
+55    |Info:    ------------------------------------------------------
+56    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-3 Device 10DE:2204 Subsystem: 1462:3884
+56    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-1 Device 8086:7A23 Subsystem: 1849:7A23
+56    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-6 Device 10DE:2204 Subsystem: 1462:3884
+56    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-4 Device 10DE:2204 Subsystem: 1462:3884
+56    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-2 Device 10DE:2204 Subsystem: 1462:3884
+56    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+56    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-7 Device 10DE:2204 Subsystem: 1462:3884
+56    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-5 Device 10DE:2204 Subsystem: 1462:3884
+56    |Info:    ------------------------------------------------------
+56    |Info:    |               Detecting I2C devices                |
+56    |Info:    ------------------------------------------------------
+337   |Info:    ------------------------------------------------------
+337   |Info:    |            Detecting I2C DIMM modules              |
+337   |Info:    ------------------------------------------------------
+337   |Info:    [ResourceManager] Detected occupied slot 1, bus 1, type DDR5
+341   |Info:    [ResourceManager] Detected occupied slot 3, bus 1, type DDR5
+358   |Info:    ------------------------------------------------------
+358   |Info:    |               Detecting I2C PCI devices            |
+358   |Info:    ------------------------------------------------------
+359   |Info:    [MSI GeForce RTX 3090 Gaming X Trio] Registering RGB controller
+363   |Info:    ------------------------------------------------------
+363   |Info:    |               Detecting HID devices                |
+363   |Info:    ------------------------------------------------------
+381   |Info:    [ASRock Z790M-ITX WiFi] Registering RGB controller
+381   |Info:    ------------------------------------------------------
+381   |Info:    |            Detecting libusb HID devices            |
+381   |Info:    ------------------------------------------------------
+386   |Info:    ------------------------------------------------------
+386   |Info:    |              Detecting other devices               |
+386   |Info:    ------------------------------------------------------
+409   |Info:    [ResourceManager] Calling Post-detection callbacks
+409   |Info:    ------------------------------------------------------
+409   |Info:    |                Detection completed                 |
+409   |Info:    ------------------------------------------------------
+409   |Dialog:  <h2>Some internal devices may not be detected:</h2><p>One or more I2C or SMBus interfaces failed to initialize.</p><p><b>RGB DRAM modules, some motherboards' onboard RGB lighting, and RGB Graphics Cards, will not be available in OpenRGB</b> without I2C or SMBus.</p><h4>How to fix this:</h4><p>On Linux, this is usually because the i2c-dev module is not loaded.</p><p>You must load the i2c-dev module along with the correct i2c driver for your motherboard. This is usually i2c-piix4 for AMD systems and i2c-i801 for Intel systems.</p><p>See <a href='https://help.openrgb.org/'>help.openrgb.org</a> for additional troubleshooting steps if you keep seeing this message.<br></p><h3>If you are not using internal RGB on a desktop this message is not important to you.</h3>

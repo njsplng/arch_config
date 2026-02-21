@@ -1,0 +1,121 @@
+[manager]
+cwd = {{ fg = "{color6}" }}
+
+# Hovered file (Cursor)
+# Background is active color, text is dark (color0) for contrast
+hovered = {{ fg = "{color0}", bg = "{active}" }}
+preview_hovered = {{ underline = true }}
+
+# Find/Search
+find_keyword = {{ fg = "{color3}", bold = true, italic = true }}
+find_position = {{ fg = "{color5}", bg = "{color0}", italic = true }}
+
+# Markers
+marker_copied = {{ fg = "{color2}", bg = "{color2}" }}
+marker_cut = {{ fg = "{color1}", bg = "{color1}" }}
+marker_marked = {{ fg = "{color3}", bg = "{color3}" }}
+marker_selected = {{ fg = "{color4}", bg = "{color4}" }}
+
+# Tab counts
+count_copied = {{ fg = "{color0}", bg = "{color2}" }}
+count_cut = {{ fg = "{color0}", bg = "{color1}" }}
+count_selected = {{ fg = "{color0}", bg = "{color4}" }}
+
+# Borders
+border_symbol = "│"
+border_style = {{ fg = "{color8}" }}
+
+# Syntax Highlighting
+syntect_theme = "~/.config/yazi/Catppuccin-mocha.tmTheme"
+
+[mode]
+# Normal Mode
+# Main: The "NORMAL" label (Accent BG, Dark Text)
+# Alt: The rest of the bar (Dark BG, Light Text)
+normal_main = {{ fg = "{color0}", bg = "{active}", bold = true }}
+normal_alt = {{ fg = "{color15}", bg = "{color0}" }}
+
+# Select Mode
+select_main = {{ fg = "{color0}", bg = "{color5}", bold = true }}
+select_alt = {{ fg = "{color5}", bg = "{color0}" }}
+
+# Unset Mode
+unset_main = {{ fg = "{color0}", bg = "{color2}", bold = true }}
+unset_alt = {{ fg = "{color2}", bg = "{color0}" }}
+
+[tabs]
+# Active Tab (Accent BG)
+active = {{ fg = "{color0}", bg = "{active}" }}
+# Inactive Tab (Dark BG, Light Text)
+inactive = {{ fg = "{color15}", bg = "{color0}" }}
+
+sep_inner = {{ open = "", close = "" }}
+sep_outer = {{ open = " ", close = " " }}
+
+[status]
+# Overall Status Bar (Dark BG, Light Text)
+overall = {{ fg = "{color15}", bg = "{color0}" }}
+sep_left = {{ open = "", close = "" }}
+sep_right = {{ open = "", close = "" }}
+
+# Permissions
+perm_type = {{ fg = "{color4}" }}
+perm_read = {{ fg = "{color2}" }}
+perm_write = {{ fg = "{color3}" }}
+perm_exec = {{ fg = "{color1}" }}
+perm_sep = {{ fg = "{color8}" }}
+
+# Progress Bar
+progress_label = {{ fg = "{color15}", bold = true }}
+progress_normal = {{ fg = "{active}", bg = "{color0}" }}
+progress_error = {{ fg = "{color1}", bg = "{color0}" }}
+
+[input]
+border = {{ fg = "{active}" }}
+title = {{ fg = "{active}" }}
+value = {{ fg = "{color15}" }}
+selected = {{ bg = "{active}" }}
+
+[confirm]
+border = {{ fg = "{active}" }}
+title = {{ fg = "{active}" }}
+content = {{ fg = "{color15}" }}
+list = {{ fg = "{color6}" }}
+btn_yes = {{ fg = "{color0}", bg = "{color2}" }}
+btn_no = {{ fg = "{color0}", bg = "{color1}" }}
+btn_labels = [ "  Yes  ", "  No  " ]
+
+[which]
+mask = {{ bg = "{color0}" }}
+cand = {{ fg = "{color6}" }}
+rest = {{ fg = "{color4}" }}
+desc = {{ fg = "{color5}" }}
+separator = "  "
+separator_style = {{ fg = "{color8}" }}
+
+[notify]
+title_info = {{ fg = "{color2}" }}
+title_warn = {{ fg = "{color3}" }}
+title_error = {{ fg = "{color1}" }}
+
+[filetype]
+rules = [
+	# Images
+	{{ mime = "image/*", fg = "{color5}" }},
+	# Videos
+	{{ mime = "video/*", fg = "{color6}" }},
+	# Audio
+	{{ mime = "audio/*", fg = "{color6}" }},
+	# Archives
+	{{ mime = "application/*zip", fg = "{color4}" }},
+	{{ mime = "application/x-tar", fg = "{color4}" }},
+	{{ mime = "application/x-bzip2", fg = "{color4}" }},
+	{{ mime = "application/x-7z-compressed", fg = "{color4}" }},
+	{{ mime = "application/x-rar", fg = "{color4}" }},
+	# Documents
+	{{ mime = "application/pdf", fg = "{color15}" }},
+	# Fallback
+	{{ name = "*", fg = "{color15}" }},
+	{{ name = "*/", fg = "{color4}" }}
+]
+

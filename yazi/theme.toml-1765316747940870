@@ -1,0 +1,121 @@
+[manager]
+cwd = { fg = "#8B3036" }
+
+# Hovered file (Cursor)
+# Background is active color, text is dark (color0) for contrast
+hovered = { fg = "#231312", bg = "#343742" }
+preview_hovered = { underline = true }
+
+# Find/Search
+find_keyword = { fg = "#414553", bold = true, italic = true }
+find_position = { fg = "#405366", bg = "#231312", italic = true }
+
+# Markers
+marker_copied = { fg = "#3B5063", bg = "#3B5063" }
+marker_cut = { fg = "#3B4555", bg = "#3B4555" }
+marker_marked = { fg = "#414553", bg = "#414553" }
+marker_selected = { fg = "#6A434F", bg = "#6A434F" }
+
+# Tab counts
+count_copied = { fg = "#231312", bg = "#3B5063" }
+count_cut = { fg = "#231312", bg = "#3B4555" }
+count_selected = { fg = "#231312", bg = "#6A434F" }
+
+# Borders
+border_symbol = "│"
+border_style = { fg = "#906667" }
+
+# Syntax Highlighting
+syntect_theme = "~/.config/yazi/Catppuccin-mocha.tmTheme"
+
+[mode]
+# Normal Mode
+# Main: The "NORMAL" label (Accent BG, Dark Text)
+# Alt: The rest of the bar (Dark BG, Light Text)
+normal_main = { fg = "#231312", bg = "#343742", bold = true }
+normal_alt = { fg = "#ce9294", bg = "#231312" }
+
+# Select Mode
+select_main = { fg = "#231312", bg = "#405366", bold = true }
+select_alt = { fg = "#405366", bg = "#231312" }
+
+# Unset Mode
+unset_main = { fg = "#231312", bg = "#3B5063", bold = true }
+unset_alt = { fg = "#3B5063", bg = "#231312" }
+
+[tabs]
+# Active Tab (Accent BG)
+active = { fg = "#231312", bg = "#343742" }
+# Inactive Tab (Dark BG, Light Text)
+inactive = { fg = "#ce9294", bg = "#231312" }
+
+sep_inner = { open = "", close = "" }
+sep_outer = { open = " ", close = " " }
+
+[status]
+# Overall Status Bar (Dark BG, Light Text)
+overall = { fg = "#ce9294", bg = "#231312" }
+sep_left = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+# Permissions
+perm_type = { fg = "#6A434F" }
+perm_read = { fg = "#3B5063" }
+perm_write = { fg = "#414553" }
+perm_exec = { fg = "#3B4555" }
+perm_sep = { fg = "#906667" }
+
+# Progress Bar
+progress_label = { fg = "#ce9294", bold = true }
+progress_normal = { fg = "#343742", bg = "#231312" }
+progress_error = { fg = "#3B4555", bg = "#231312" }
+
+[input]
+border = { fg = "#343742" }
+title = { fg = "#343742" }
+value = { fg = "#ce9294" }
+selected = { bg = "#343742" }
+
+[confirm]
+border = { fg = "#343742" }
+title = { fg = "#343742" }
+content = { fg = "#ce9294" }
+list = { fg = "#8B3036" }
+btn_yes = { fg = "#231312", bg = "#3B5063" }
+btn_no = { fg = "#231312", bg = "#3B4555" }
+btn_labels = [ "  Yes  ", "  No  " ]
+
+[which]
+mask = { bg = "#231312" }
+cand = { fg = "#8B3036" }
+rest = { fg = "#6A434F" }
+desc = { fg = "#405366" }
+separator = "  "
+separator_style = { fg = "#906667" }
+
+[notify]
+title_info = { fg = "#3B5063" }
+title_warn = { fg = "#414553" }
+title_error = { fg = "#3B4555" }
+
+[filetype]
+rules = [
+	# Images
+	{ mime = "image/*", fg = "#405366" },
+	# Videos
+	{ mime = "video/*", fg = "#8B3036" },
+	# Audio
+	{ mime = "audio/*", fg = "#8B3036" },
+	# Archives
+	{ mime = "application/*zip", fg = "#6A434F" },
+	{ mime = "application/x-tar", fg = "#6A434F" },
+	{ mime = "application/x-bzip2", fg = "#6A434F" },
+	{ mime = "application/x-7z-compressed", fg = "#6A434F" },
+	{ mime = "application/x-rar", fg = "#6A434F" },
+	# Documents
+	{ mime = "application/pdf", fg = "#ce9294" },
+	# Fallback
+	{ name = "*", fg = "#ce9294" },
+	{ name = "*/", fg = "#6A434F" }
+]
+

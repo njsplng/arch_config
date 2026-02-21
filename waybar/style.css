@@ -1,0 +1,134 @@
+@import "colors.css";
+
+/* Reset Global */
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Transparent Bar */
+window#waybar {
+    background-color: transparent;
+    color: @color15;
+}
+
+/* --- LEFT CONTAINER (Technicals) --- */
+/* This wraps all the cpu, memory, etc. modules */
+.modules-left {
+    background-color: rgba(0, 0, 0, 0.6); /* Fallback if color0 fails */
+    background-color: alpha(@color0, 0.6); /* From your colors.css */
+    
+    border: 1px solid @color15; /* Thin border */
+    border-radius: 4px; /* Optional: slight rounding */
+    
+    padding: 0px 12px; /* Padding inside the border */
+    margin: 4px; /* Spacing away from screen edge */
+}
+
+/* --- MODULES INSIDE LEFT --- */
+/* Reset individual modules so they don't have backgrounds */
+#cpu, #temperature, #custom-gpu-usage, #custom-gpu-temp, 
+#memory, #disk, #memory.swap, #network, #bluetooth, 
+#pulseaudio {
+    background-color: transparent;
+    color: @color15;
+    padding: 0;
+    margin: 0;
+}
+
+/* --- CENTER & RIGHT --- */
+/* You can style these similarly if you want, or leave them transparent */
+.modules-center {
+    background-color: transparent;
+    margin: 4px;
+}
+
+.modules-right {
+    background-color: rgba(0, 0, 0, 0.6); /* Fallback if color0 fails */
+    background-color: alpha(@color0, 0.6); /* From your colors.css */
+    
+    border: 1px solid @color15; /* Thin border */
+    border-radius: 4px; /* Optional: slight rounding */
+    
+    padding: 0px 20px; /* Padding inside the border */
+    margin: 4px; /* Spacing away from screen edge */
+}
+
+#workspaces {
+    /* Container styling */
+    background-color: transparent;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    /* Optional: Add a background to the container itself */
+    /* background-color: rgba(0,0,0,0.2); */
+    /* border-radius: 16px; */
+}
+
+#workspaces button {
+    /* INACTIVE STATE */
+    box-shadow: none;
+    text-shadow: none;
+    padding: 0px;
+    border-radius: 9px; /* Pill shape */
+    margin-top: 4px;
+    margin-bottom: 4px;
+    margin-left: 3px; /* Spacing between dots */
+    margin-right: 3px;
+    min-height: 0px; 
+    /* The inactive dots are small squares/circles */
+    min-width: 12px; 
+   	font-size: 0px; 
+    color: transparent; /* Hide any text */
+    background-color: @color8; /* Inactive color (e.g. gray) */
+    
+    /* SMOOTH ANIMATION */
+    transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682);
+}
+
+#workspaces button.active {
+    /* ACTIVE STATE (Wide Pill) */
+    background-color: @color15; /* Active color (e.g. white) */
+    
+    /* Make it wider */
+    min-width: 36px; 
+   	min-height: 0px; 
+    border-radius: 7px; 
+}
+
+#workspaces button.urgent {
+    background-color: @color1; /* Red for urgency */
+    min-width: 12px; /* Keep it small but colored? Or make it wide? */
+}
+
+#workspaces button:hover {
+    background-color: @color4; /* Hover color */
+	min-height: 0px;
+}
+
+#custom-divider {
+	min-width: 2px;
+	font-size: 0;
+	margin: 6px 16px;
+	background-color: @color15;
+}
+
+#custom-spacer {
+	min-width: 12px;
+	font-size: 0;
+	background-color: transparent;
+}
+
+#mpris.playing, #mpris.paused {
+    transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682);
+	padding-right: 18px;
+	border-right: solid 2px @color15;
+	margin: 6px 16px;
+	margin-left: 0;
+}
+
+

@@ -1,0 +1,15 @@
+[Base]
+; wpg
+accent             = {color13.strip}
+accent-active      = {color13.strip}
+accent-inactive    = {color0.strip}
+banner             = {color13.strip}
+border-active      = {color13.strip}
+border-inactive    = {color8.strip}
+header             = {color8.strip}
+highlight          = {color13.strip}
+main               = {color0.strip}
+notification       = {color12.strip}
+notification-error = {color9.strip}
+subtext            = {color7.strip}
+text               = {color15.strip}

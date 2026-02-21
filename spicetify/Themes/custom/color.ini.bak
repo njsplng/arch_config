@@ -1,0 +1,23 @@
+[Base]
+; wpg
+text               = ce9294
+subtext            = ce9294
+nav-active-text    = ce9294
+main               = 231312
+sidebar            = 405366
+player             = 231312
+card               = 906667
+shadow             = 231312
+main-secondary     = 3B4555
+button             = 6A434F
+button-secondary   = ce9294
+button-active      = 6A434F
+button-disabled    = 906667
+nav-active         = 6A434F
+play-button        = 6A434F
+tab-active         = 906667
+notification       = 6A434F
+notification-error = 3B4555
+playback-bar       = ce9294
+misc               = ce9294
+

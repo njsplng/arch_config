@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/admin/.config/wallpapers/wallpaper6.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#1b0f0b",
+        "foreground": "#f1ebde",
+        "cursor": "#f1ebde"
+    },
+    "colors": {
+        "color0": "#1b0f0b",
+        "color1": "#DFA069",
+        "color2": "#768E87",
+        "color3": "#A6A599",
+        "color4": "#CBB89F",
+        "color5": "#B3C7BB",
+        "color6": "#E0D0B1",
+        "color7": "#f1ebde",
+        "color8": "#a8a49b",
+        "color9": "#DFA069",
+        "color10": "#768E87",
+        "color11": "#A6A599",
+        "color12": "#CBB89F",
+        "color13": "#B3C7BB",
+        "color14": "#E0D0B1",
+        "color15": "#f1ebde"
+    }
+}

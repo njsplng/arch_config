@@ -1,0 +1,46 @@
+    OpenRGB v0.9+ (1.0rc2)
+    Commit:  from 
+    Launched: 20260106_224712
+====================================================================================================
+
+52    |Info:    [ResourceManager] Initializing HID interfaces: Success
+52    |Info:    ------------------------------------------------------
+52    |Info:    |               Start device detection               |
+52    |Info:    ------------------------------------------------------
+55    |Info:    ------------------------------------------------------
+55    |Info:    |             Detecting I2C interfaces               |
+55    |Info:    ------------------------------------------------------
+55    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-3 Device 10DE:2204 Subsystem: 1462:3884
+55    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-1 Device 8086:7A23 Subsystem: 1849:7A23
+55    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-6 Device 10DE:2204 Subsystem: 1462:3884
+55    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-4 Device 10DE:2204 Subsystem: 1462:3884
+55    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-2 Device 10DE:2204 Subsystem: 1462:3884
+55    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+55    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-7 Device 10DE:2204 Subsystem: 1462:3884
+55    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-5 Device 10DE:2204 Subsystem: 1462:3884
+55    |Info:    ------------------------------------------------------
+55    |Info:    |               Detecting I2C devices                |
+55    |Info:    ------------------------------------------------------
+361   |Info:    ------------------------------------------------------
+361   |Info:    |            Detecting I2C DIMM modules              |
+361   |Info:    ------------------------------------------------------
+362   |Info:    [ResourceManager] Detected occupied slot 1, bus 1, type DDR5
+366   |Info:    [ResourceManager] Detected occupied slot 3, bus 1, type DDR5
+384   |Info:    ------------------------------------------------------
+384   |Info:    |               Detecting I2C PCI devices            |
+384   |Info:    ------------------------------------------------------
+396   |Info:    [MSI GeForce RTX 3090 Gaming X Trio] Registering RGB controller
+397   |Info:    ------------------------------------------------------
+397   |Info:    |               Detecting HID devices                |
+397   |Info:    ------------------------------------------------------
+414   |Info:    [ASRock Z790M-ITX WiFi] Registering RGB controller
+414   |Info:    ------------------------------------------------------
+414   |Info:    |            Detecting libusb HID devices            |
+414   |Info:    ------------------------------------------------------
+420   |Info:    ------------------------------------------------------
+420   |Info:    |              Detecting other devices               |
+420   |Info:    ------------------------------------------------------
+424   |Info:    [ResourceManager] Calling Post-detection callbacks
+424   |Info:    ------------------------------------------------------
+424   |Info:    |                Detection completed                 |
+424   |Info:    ------------------------------------------------------

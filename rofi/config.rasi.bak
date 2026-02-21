@@ -1,0 +1,113 @@
+configuration {
+  modes: [ combi ];
+  combi-modes: [ window, drun, run ];
+  calc-command: "echo -n '{result}' | sed 's/.*= //' | wl-copy";
+}
+@theme "default"
+window {
+width: 650px;
+font-family: "RobotoMono Nerd Font";
+margin: 0px;
+border: 1px solid;
+border-color: #6A434F;
+background-color: #231312;
+border-radius: 10px;
+}
+
+inputbar {
+text-color: #3B4555;
+padding: 12px 6px;
+background-color: #231312;
+}
+
+message {
+background-color: transparent;
+border-color: #6A434F;
+padding: 1px;
+}
+
+textbox {
+background-color: transparent;
+}
+
+listview {
+lines: 5;
+background-color: transparent;
+scrollbar: false;
+border: 3px 0 0;
+border-color: #3B4555;
+padding: 4px 0 0;
+}
+
+element {
+background-color: transparent;
+padding: 12px 10px;
+border: 0;
+border-radius: 5px;
+}
+
+element-text {
+background-color: transparent;
+text-color: inherit;
+}
+
+element.normal.normal {
+background-color: transparent;
+text-color: #ce9294;
+}
+
+element.normal.urgent {
+background-color: transparent;
+text-color: #ce9294;
+}
+
+element.normal.active {
+background-color: transparent;
+text-color: #ce9294;
+}
+
+element.alternate.normal {
+background-color: transparent;
+text-color: #ce9294;
+}
+
+element.alternate.urgent {
+background-color: transparent;
+text-color: #ce9294;
+}
+
+element.alternate.active {
+background-color: transparent;
+text-color: #ce9294;
+}
+
+element.selected.normal {
+background-color: #6A434F;
+text-color: #ce9294;
+}
+
+element.selected.urgent {
+background-color: #6A434F;
+text-color: #ce9294;
+}
+
+element.selected.active {
+background-color: #6A434F;
+text-color: #ce9294;
+}
+
+scrollbar {
+width: 4px;
+border: 0;
+handle-color: #ce9294;
+handle-width: 8px;
+padding: 0;
+}
+
+prompt {
+text-color: #3B4555;
+}
+
+entry {
+text-color: #ce9294;
+}

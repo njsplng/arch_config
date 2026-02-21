@@ -1,0 +1,193 @@
+// -*- mode: jsonc -*-
+{
+    "reload_style_on_change": true,
+    // "layer": "top", // Waybar at top layer
+    // "position": "bottom", // Waybar position (top|bottom|left|right)
+    "height": 24, // Waybar height (to be removed for auto height)
+    "spacing": 0,
+    // "width": 1280, // Waybar width
+    "spacing": 4, // Gaps between modules (4px)
+    // Choose the order of the modules
+    "modules-left": [
+        "cpu",
+        "temperature",
+        "custom/gpu-usage",
+        "custom/gpu-temp",
+        "custom/spacer",
+        "memory",
+        "memory#swap",
+        "custom/gpu-memory",
+        "disk",
+        "custom/spacer",
+        "network",
+        "custom/net-speed",
+        "custom/nordvpn",
+        "custom/tailscale",
+        "custom/spacer",
+        "bluetooth",
+        "pulseaudio",
+        "custom/spacer",
+        "custom/pacman",
+        "custom/yay",
+    ],
+    "modules-center": [
+        "hyprland/workspaces"
+    ],
+    "modules-right": [
+        "mpris",
+        "custom/wallpaper",
+        "custom/divider",
+        "clock"
+    ],
+    "clock": {
+        "interval": 60,
+        // %m = month (01-12)
+        // %d = day (01-31)
+        // %H = hour (00-23)
+        // %M = minute (00-59)
+        "format": "{:%m-%d %H:%M}", 
+
+        // Optional: Detailed date when you hover
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+    "cpu": {
+        "interval": 5,
+        "format": "C{usage}%",
+        "on-click": "htop"
+    },
+
+    "temperature": {
+        "interval": 5,
+        "hwmon-path": "/sys/class/hwmon/hwmon1/temp1_input", // Check your path with `sensors`
+        "critical-threshold": 80,
+        "format": "T{temperatureC}",
+        "format-critical": "T{temperatureC}*"
+    },
+
+    // Custom GPU Usage (NVIDIA default)
+    "custom/gpu-usage": {
+        "exec": "nvidia-smi --query-gpu=utilization.gpu --format=csv,noheader,nounits",
+        "format": "G{}%",
+        "interval": 1
+    },
+
+    // Custom GPU Temp (NVIDIA default)
+    "custom/gpu-temp": {
+        "exec": "nvidia-smi --query-gpu=temperature.gpu --format=csv,noheader,nounits",
+        "format": "T{}",
+        "interval": 1
+    },
+
+    // Custom GPU Usage (NVIDIA default)
+    "custom/gpu-memory": {
+        "exec": "nvidia-smi --query-gpu=utilization.memory --format=csv,noheader,nounits",
+        "format": "G{}%",
+        "interval": 1
+    },
+
+    "custom/net-speed": {
+        "exec": "bash ~/.config/waybar/scripts/net-speed.sh",
+        "format": "{}",
+        "interval": 1
+    },
+    "custom/tailscale": {
+        "exec": "bash ~/.config/waybar/scripts/tailscale.sh",
+        "format": "T{}",
+        "interval": 1
+    },
+
+    "custom/nordvpn": {
+        "exec": "bash ~/.config/waybar/scripts/nordvpn.sh",
+        "format": "{}",
+        "interval": 1
+    },
+    "memory": {
+        "interval": 10,
+        "format": "M{percentage}%"
+    },
+
+    "disk": {
+        "interval": 10,
+        "format": "D{percentage_used}%",
+        "path": "/"
+    },
+
+    // Second instance of memory module specifically for Swap
+    "memory#swap": {
+        "interval": 10,
+        "format": "S{swapPercentage}%"
+    },
+
+    "network": {
+        "interval": 5,
+        "format-wifi": "W{signalStrength}%",
+        "format-ethernet": "ETH",
+        "format-disconnected": "DC",
+        "tooltip-format": "{ifname}: {ipaddr}/{cidr}"
+    },
+
+    "bluetooth": {
+        "format": "B{status}",
+        "format-connected": "BC",
+        "format-connected-battery": " {device_alias} {device_battery_percentage}%",
+        "on-click": "bluetoothctl connect 20:F4:D4:3A:A1:92"
+    },
+
+    "pulseaudio": {
+        "format": "V{volume}%",
+        "format-muted": "M",
+        "on-click": "pavucontrol"
+    },
+    "hyprland/workspaces": {
+        "format": " ",
+        "on-click": "activate",
+        "format-icons": {
+            "active": " ",
+            "default": " "
+        },
+        // This makes workspaces 1-5 always visible
+        "persistent-workspaces": {
+            "*": 1 
+        },
+        "sort-by-number": true
+    },
+    "mpris": {
+        "format": "{position}/{length} {artist} - {title}",
+        "interval": 1, // Update every second
+        "format-len": 40
+    },
+    "custom/divider": {
+        "format": " "
+    },
+    "custom/spacer": {
+        "format": " "
+    },
+    "custom/pacman": {
+        "format": "P{}",
+        "interval": 3600,                    
+        "exec": "checkupdates | wc -l",       
+        "exec-if": "exit 0",
+        "on-click": "kitty -e sh -c 'sudo pacman -Syu; echo Done - Press enter to exit; read'",
+        "signal": 8,
+        "tooltip": true,
+        "tooltip-format": "Pacman Updates"
+    },
+
+    "custom/yay": {
+        "format": "Y{}",
+        "interval": 3600,                   
+        "exec": "yay -Qua | wc -l",        
+        "exec-if": "exit 0",              
+        "on-click": "kitty -e sh -c 'yay -Sua; echo Done - Press enter to exit; read'",
+        "signal": 8,
+        "tooltip": true,
+        "tooltip-format": "AUR Updates"
+    },
+    "custom/wallpaper": {
+        "format": "W{}",
+        "exec": "~/.config/waybar/scripts/wallpaper.sh get",
+        "interval": "once",
+        "signal": 1,
+    }
+
+}

@@ -1,0 +1,28 @@
+{
+    "wallpaper": "/home/admin/.config/wpg/wallpapers/wallpaper1.png",
+    "alpha": "100",
+
+    "special": {
+        "background": "#100f0c",
+        "foreground": "#ffffdb",
+        "cursor": "#ffffdb"
+    },
+    "colors": {
+        "color0": "#100f0c",
+        "color1": "#926F3A",
+        "color2": "#554C45",
+        "color3": "#B88C3A",
+        "color4": "#6F5C48",
+        "color5": "#B08C53",
+        "color6": "#907149",
+        "color7": "#e1cbaa",
+        "color8": "#2c2921",
+        "color9": "#cb933e",
+        "color10": "#78614f",
+        "color11": "#feba3b",
+        "color12": "#9c7751",
+        "color13": "#f5b95b",
+        "color14": "#c99450",
+        "color15": "#ffffdb"
+    }
+}
